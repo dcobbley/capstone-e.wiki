@@ -1,0 +1,1 @@
+Please post cool resources that you've found relevant to Firefox OS.
