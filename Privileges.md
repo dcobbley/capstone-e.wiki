@@ -1,0 +1,1 @@
+Research what data is available with certified application privileges. 
