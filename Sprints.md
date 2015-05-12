@@ -1,4 +1,4 @@
-# Sprint #1:
+# Sprint #1: (Current Sprint)
 ### Research what data is available with certified application privileges
 [Data Privileges](https://github.com/dcobbley/capstone-e/wiki/Privileges)
 
