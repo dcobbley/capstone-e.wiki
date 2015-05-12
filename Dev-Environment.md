@@ -1,1 +1,1 @@
-How to configure dev environment.
+How to configure the dev environment.
