@@ -1,0 +1,1 @@
+Please insert information about what makes strings on applications localizable.
