@@ -6,7 +6,7 @@ Alarm API (OS API):
  <p>The Alarm API allows applications to schedule actions to be run in the future. </p>
              <p><h5>https://wiki.mozilla.org/WebAPI/AlarmAPI</h5></p>
              <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/MozAlarmsManager</h5></p>
-             <p><h5>https://developer.mozilla.org/en-US/docs/Web                                  /API/Alarm_API#Permissions_for_the_Alarm_API</h5>    </p>
+             <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/Alarm_API#Permissions_for_the_Alarm_API</h5></p>
 
 
 Window Timers (Web API):
