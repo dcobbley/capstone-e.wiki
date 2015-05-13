@@ -3,7 +3,7 @@ Research timer API
 Options:
 
 Alarm API (OS API):
-The Alarm API allows applications to schedule actions to be run in the future.
+<p>The Alarm API allows applications to schedule actions to be run in the future. </p>
              <p><h5>https://wiki.mozilla.org/WebAPI/AlarmAPI</h5></p>
              <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/MozAlarmsManager</h5></p>
 
