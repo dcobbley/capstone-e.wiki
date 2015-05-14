@@ -29,13 +29,4 @@
 
 ***
 
-### Setup tool change
-[Tools](https://github.com/dcobbley/capstone-e/wiki/Tool-Change)
-
-
-
-***
-
-***
-
 [Archived Sprints](https://github.com/dcobbley/capstone-e/wiki/Previous-Sprints)
