@@ -5,15 +5,20 @@ Options:
 Alarm API (OS API):
  <p>The Alarm API allows applications to schedule actions to be run in the future. </p>
  <p>
-Here is the link to the alarm app in firefox os which includes repeating alarms: https://github.com/mozilla-b2g/gaia/blob/master/apps/clock/js/alarm.js</p>
-<p></p><p></p>
+Here is the link to the alarm app in firefox os which includes repeating alarms: https://github.com/mozilla-b2g/gaia/blob/master/apps/clock/js/alarm.js</p>  
+
+    
+    
+
  <p><h5>https://wiki.mozilla.org/WebAPI/AlarmAPI</h5></p>
  <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/MozAlarmsManager</h5></p>
  <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/Alarm_API#Permissions_for_the_Alarm_API</h5></p>
  <p><h5>https://developer.mozilla.org/en-US/Apps/Build/User_notifications/Using_Alarms_to_notify_users</h5></p>
-<p></p>
+    
+
 Example:
-Source: http://stackoverflow.com/questions/24632762/firefox-os-alarm-to-wake-up-closed-app
+Source: http://stackoverflow.com/questions/24632762/firefox-os-alarm-to-wake-up-closed-app  
+
 
 Here's some simple code that adds and responds to an alarm (from app-days-dhaka).
 
@@ -44,8 +49,10 @@ function launchSelf() {
     }
   };
 }
+  
 
-Open the app (this will set the alarm), then close the app immediately (via long press on home). After 30 seconds the app will open again automatically.
+Open the app (this will set the alarm), then close the app immediately (via long press on home). After 30 seconds the app will open again automatically.  
+
 
 
 
