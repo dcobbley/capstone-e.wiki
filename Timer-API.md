@@ -10,6 +10,7 @@ Alarm API (OS API):
  <p><h5>https://developer.mozilla.org/en-US/Apps/Build/User_notifications/Using_Alarms_to_notify_users</h5></p>
 
 Example:
+Source: http://stackoverflow.com/questions/24632762/firefox-os-alarm-to-wake-up-closed-app
 
 Here's some simple code that adds and responds to an alarm (from app-days-dhaka).
 
