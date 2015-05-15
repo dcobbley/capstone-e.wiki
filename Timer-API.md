@@ -9,6 +9,45 @@ Alarm API (OS API):
  <p><h5>https://developer.mozilla.org/en-US/docs/Web/API/Alarm_API#Permissions_for_the_Alarm_API</h5></p>
  <p><h5>https://developer.mozilla.org/en-US/Apps/Build/User_notifications/Using_Alarms_to_notify_users</h5></p>
 
+Example:
+
+Here's some simple code that adds and responds to an alarm (from app-days-dhaka).
+
+var request = navigator.mozAlarms.add(new Date((+new Date()) + 30000), 'ignoreTimezone', {
+  type: 'yolo'
+});
+
+console.log('setting to', new Date((+new Date()) + 30000) + '')
+
+request.onsuccess = function() {
+  console.log('success');
+}
+
+request.onerror = function() {
+  console.error('err');
+}
+
+navigator.mozSetMessageHandler('alarm', function() {
+  console.log('alarm');
+  launchSelf();
+});
+
+function launchSelf() {
+  var request = window.navigator.mozApps.getSelf();
+  request.onsuccess = function() {
+    if (request.result) {
+      request.result.launch();
+    }
+  };
+}
+
+Open the app (this will set the alarm), then close the app immediately (via long press on home). After 30 seconds the app will open again automatically.
+
+We could possibly implement the request functionality with some control to re-launch after the request has been launched/ processed successfully.
+
+
+
+
 
 Window Timers (Web API):
  <p>Calls a function or executes a code snippet repeatedly, with a fixed time delay between each call to that function. Returns an intervalID </p>
