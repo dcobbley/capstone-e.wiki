@@ -1,6 +1,4 @@
-
-Can we get API usage examples here as well?  
-(e.g. Export & Import.)  
+[https://developer.mozilla.org/en-US/Apps/Build/App_permissions](https://developer.mozilla.org/en-US/Apps/Build/App_permissions)
 
 Manifest permission| API name | Description | Minimum app type required	| access property | Platform
 ----|-----|-----|-----|-----|----
