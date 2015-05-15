@@ -49,7 +49,7 @@ Open the app (this will set the alarm), then close the app immediately (via long
 
 
 
-
+The following will probably not be useful considering we aren't always connected to web.
 
 Window Timers (Web API):
  <p>Calls a function or executes a code snippet repeatedly, with a fixed time delay between each call to that function. Returns an intervalID </p>
