@@ -1,3 +1,5 @@
+# Unblocking the UI Thread with the Web Worker API
+
 For the official MDN documentation on the Web Worker API, go to https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers.
 
 The Worker constructor takes a single argument, which is the URI of a JavaScript file containing a script to execute. The Worker and the UI thread communicate via the postMethod() method (to send) and the onmessage event (to receive). This raises a Message event, which contains a "data" member that holds whatever payload is being transmitted.
