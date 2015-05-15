@@ -21,6 +21,7 @@ Source: http://stackoverflow.com/questions/24632762/firefox-os-alarm-to-wake-up-
 
 
 Here's some simple code that adds and responds to an alarm (from app-days-dhaka).
+```javascript
 
 var request = navigator.mozAlarms.add(new Date((+new Date()) + 30000), 'ignoreTimezone', {  
   type: 'yolo'  
@@ -49,7 +50,7 @@ function launchSelf() {
     }  
   };  
 }  
-  
+'''
 
 Open the app (this will set the alarm), then close the app immediately (via long press on home). After 30 seconds the app will open again automatically.  
 
