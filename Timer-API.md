@@ -50,7 +50,7 @@ function launchSelf() {
     }  
   };  
 }  
-'''
+```
 
 Open the app (this will set the alarm), then close the app immediately (via long press on home). After 30 seconds the app will open again automatically.  
 
