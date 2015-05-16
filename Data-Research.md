@@ -1,7 +1,5 @@
 Information about the Device Storage API can be found here: https://developer.mozilla.org/en-US/docs/Web/API/Device_Storage_API
 
-An example Contact Export app: https://github.com/soapdog/firefoxos-sample-app-contact-exporter
-
 App permissions reference: https://developer.mozilla.org/en-US/Apps/Build/App_permissions
 
 # Storage Areas
@@ -29,3 +27,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/MozMobileMessageManager
 We should be able to use getMessages() with a filter that grabs messages between the last backup and the current time; see here for details https://developer.mozilla.org/en-US/docs/Web/API/MozSmsFilter.
 
 We may have to grab SMS data raw, though, because I'm not sure how to restore messages using this API.
+
+# Contacts
+
+Backing up and restoring contacts should be relatively easy, since we can export and import them in the standardized vCard format; see the following example project for details: https://github.com/soapdog/firefoxos-sample-app-contact-exporter
