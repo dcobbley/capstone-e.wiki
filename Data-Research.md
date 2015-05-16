@@ -2,6 +2,8 @@ Information about the Device Storage API can be found here: https://developer.mo
 
 An example Contact Export app: https://github.com/soapdog/firefoxos-sample-app-contact-exporter
 
+App permissions reference: https://developer.mozilla.org/en-US/Apps/Build/App_permissions
+
 # Storage Areas
 
 * sdcard is the name of both the sdcard and internal storage, for reasons I cannot explain.
