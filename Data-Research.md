@@ -20,4 +20,10 @@ We can either grab files by name or by iterating over files in one of the above 
 
 # Listening for Changes
 
-It's possible to have events listen for changes made to storage areas. Since our backup will likely be periodic instead of constant, we probably won't need to do this, but it's worth knowing that the option exists.
+It's possible to have events listen for changes made to storage areas. For things like pictures, music, or videos, watching for changes and keeping a log of changes may be a good way to specify what we need for incremental backups.
+
+# Finding SMS Messages
+
+https://developer.mozilla.org/en-US/docs/Web/API/MozMobileMessageManager
+
+We should be able to use getMessages() with a filter that grabs messages between the last backup and the current time; see here for details https://developer.mozilla.org/en-US/docs/Web/API/MozSmsFilter.
