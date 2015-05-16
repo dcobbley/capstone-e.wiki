@@ -27,3 +27,5 @@ It's possible to have events listen for changes made to storage areas. For thing
 https://developer.mozilla.org/en-US/docs/Web/API/MozMobileMessageManager
 
 We should be able to use getMessages() with a filter that grabs messages between the last backup and the current time; see here for details https://developer.mozilla.org/en-US/docs/Web/API/MozSmsFilter.
+
+We may have to grab SMS data raw, though, because I'm not sure how to restore messages using this API.
