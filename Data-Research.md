@@ -12,7 +12,7 @@ We have to declare which of these areas we want access to in our application man
 
 # Reading files
 
-We can either grab files by name or by iterating over files in one of the above storage locations. We'll probably be interested in the latter. See the code snippets on the page listed above for examples of how to do this.
+We can either grab files by name or by iterating over files in one of the above storage locations. We'll probably be interested in the latter. See the code snippets on the Device Storage API page listed above for examples of how to do this.
 
 # Listening for Changes
 
