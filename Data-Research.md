@@ -1,6 +1,7 @@
 Information about the Device Storage API can be found here: https://developer.mozilla.org/en-US/docs/Web/API/Device_Storage_API
 
 App permissions reference: https://developer.mozilla.org/en-US/Apps/Build/App_permissions
+Note that this also contains the earliest OS version that supports each of these. It looks like everything we'd be concerned with is available from before 1.4 with the possible exception of Firefox profiles.
 
 # Storage Areas
 
