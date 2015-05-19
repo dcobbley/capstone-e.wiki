@@ -1,0 +1,3 @@
+Methods:
+
+options({DictOfSettings}) -> {DictOfSettings}
