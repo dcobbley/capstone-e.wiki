@@ -4,16 +4,6 @@
 
 ***
 
-### Research what makes strings or applications localizable
-[Localization](https://github.com/dcobbley/capstone-e/wiki/Localization)
-
-***
-
-### Configure development environments.
-[Dev Environment](https://github.com/dcobbley/capstone-e/wiki/Dev-Environment)
-
-***
-
 ### Audit which data is available in which versions of the OS
 [Data](https://github.com/dcobbley/capstone-e/wiki/Data-Research)
 
