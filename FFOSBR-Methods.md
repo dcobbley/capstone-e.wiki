@@ -4,6 +4,6 @@ options({DictOfSettings}?) -> {DictOfSettings}
 \# This is just a suggestion
 
 Key:  
-? == optional variable
+? == optional variable  
 function -> Return value  
 {Dictionary}  
