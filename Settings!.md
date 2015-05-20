@@ -1,5 +1,7 @@
 Stored as a dictionary.
+  
 
+(This is just a suggestion:)  
 ```
 {backupTypes: {
    photos: true,
