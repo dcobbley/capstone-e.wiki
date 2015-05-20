@@ -1,9 +1,9 @@
 Methods:
 
-options({DictOfSettings}?) -> {DictOfSettings}
-# This is just a suggestion
+options({DictOfSettings}?) -> {DictOfSettings}  
+\# This is just a suggestion
 
-Key:
-(? == optional variable)
--> Return value
-{Dictionary}
+Key:  
+? == optional variable
+function -> Return value  
+{Dictionary}  
