@@ -9,5 +9,7 @@ Worst case is that we must buffer a limited amount of photos that we read off of
 
 [Gaia settings](https://github.com/mozilla-b2g/gaia/blob/master/apps/settings/js/media_storage.js)
 
+***
+
 ## Alternatives
 Please find a way around this. Preferably we would like to be able to open the location of the main storage, and simultaneously open up the External storage to be able to pipe it through easier.
