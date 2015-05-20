@@ -9,6 +9,7 @@ We think you have to change settings to internal or external SD card and then ge
 
 Worst case is that we must buffer a limited amount of photos that we read off of the main storage, pause while we switch the external storage, and then resume to push the photos to the SD card.
 
+* Still need to find the exact functionality to switch storage mediums. 
 [Gaia settings](https://github.com/mozilla-b2g/gaia/blob/master/apps/settings/js/media_storage.js)
 
 ***
