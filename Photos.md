@@ -16,3 +16,38 @@ Worst case is that we must buffer a limited amount of photos that we read off of
 
 ## Alternatives
 Please find a way around this. Preferably we would like to be able to open the location of the main storage, and simultaneously open up the External storage to be able to pipe it through easier.
+
+
+***
+
+# Overall Tasks
+* Fetch Storage Mediums
+* Fetch/put photos
+         -Main memory
+         -External memory
+* Restore
+         -Un-put
+         -De-fetch
+         -conflict resolution
+* Directory - confirm with Team A
+         -Create/navigate
+         -How photo functionality will work with it
+* Clean up restore
+         -Delete backup
+
+
+***
+### Current Tasks that Have been assigned
+Dave: 
+-De-fetch / Unput
+
+Dean: 
+-Testing
+    -Conflicts
+    -Directories
+    -Learn QUnit
+Kai:
+-Clean / delete backup
+
+Thomas:
+-Fetch/Put photos
