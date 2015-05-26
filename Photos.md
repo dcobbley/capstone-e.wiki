@@ -56,11 +56,10 @@ Dave:
 
 Dean: 
 
-* Testing
 
-- [ ] Conflicts
+- [ ] Conflict testing
 
-- [ ] Directories
+- [ ] Directories testing
 
 - [ ] Learn QUnit
 
