@@ -58,16 +58,16 @@ Dean:
 
 -Testing
 
-    - [ ] Conflicts
+- [ ] Conflicts
 
-    - [ ] Directories
+- [ ] Directories
 
-    - [ ] Learn QUnit
+- [ ] Learn QUnit
 
 Kai:
 
-    - [ ] Clean / delete backup
+- [ ] Clean / delete backup
 
 Thomas:
 
-    - [ ] Fetch/Put photos
+- [ ] Fetch/Put photos
