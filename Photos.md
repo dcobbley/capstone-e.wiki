@@ -43,9 +43,9 @@ Dave:
 Dean: 
 
 
-- [ ] Conflict testing
+- [x] Conflict testing
       -- If a file already exist the .add method will fail with the error that the file cannot be modified.
-- [ ] Directories testing
+- [x] Directories testing
       -- To add a file to a directory simply provide the full specify the full path as the name argument to the .add method
 - [ ] Learn QUnit
 
