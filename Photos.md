@@ -56,7 +56,7 @@ Dave:
 
 Dean: 
 
--Testing
+* Testing
 
 - [ ] Conflicts
 
