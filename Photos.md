@@ -52,7 +52,7 @@ Please find a way around this. Preferably we would like to be able to open the l
 ### Current Tasks that Have been assigned
 Dave: 
 
-- [x] De-fetch / Unput
+- []     De-fetch / Unput
 
 Dean: 
 
