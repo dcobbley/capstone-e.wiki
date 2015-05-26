@@ -22,32 +22,52 @@ Please find a way around this. Preferably we would like to be able to open the l
 
 # Overall Tasks
 * Fetch Storage Mediums
+
 * Fetch/put photos
+
          -Main memory
+
          -External memory
+
 * Restore
+
          -Un-put
+
          -De-fetch
+
          -conflict resolution
+
 * Directory - confirm with Team A
+
          -Create/navigate
+
          -How photo functionality will work with it
+
 * Clean up restore
+
          -Delete backup
 
 
 ***
 ### Current Tasks that Have been assigned
 Dave: 
+
 -De-fetch / Unput
 
 Dean: 
+
 -Testing
+
     -Conflicts
+
     -Directories
+
     -Learn QUnit
+
 Kai:
+
 -Clean / delete backup
 
 Thomas:
+
 -Fetch/Put photos
