@@ -55,4 +55,4 @@ Kai:
 
 Thomas:
 
-- [ ] Fetch/Put photos
+- [x] Fetch/Put photos
