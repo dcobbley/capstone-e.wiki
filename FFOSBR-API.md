@@ -79,6 +79,23 @@ If an error occurred, it will be passed as the first parameter to the callback.
 Writes files stored in a Ffosbr backup back to Firefox OS. The contents restored depends on the backup present. Valid data types are: apps, music, photos, videos, contacts, and settings. If an error occurs, restore tries to call the "onerror" handler.
 
 
+### Settings module
+
+##### FFOSBR.Settings.load()
+WIP
+
+##### FFOSBR.Settings.getBackupDirectoryPaths()
+WIP
+
+##### FFOSBR.Settings.validate()
+WIP
+
+##### FFOSBR.Settings.set(newOptions, value)
+WIP
+
+##### FFOSBR.Settings.get(field)
+WIP
+
 ### Utilities module
 
 ##### FFOSBR.Utilities.isFunction(functionToCheck)
