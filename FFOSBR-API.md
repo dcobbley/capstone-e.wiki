@@ -51,6 +51,9 @@ This is used for tracking what files exist in the storage at all times.
 Sanitizes file names such that they are valid object keys.
 
 
+### Storage module
+Media
+
 ### Messages module
 
 ##### FFOSBR.Messages.backup(callback)
@@ -103,6 +106,5 @@ Determines whether an object is a function.
 
 ##### FFOSBR.Utilities.contactToVcard(inContact)
 WIP
-
 
 
