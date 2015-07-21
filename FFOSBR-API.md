@@ -51,8 +51,14 @@ This is used for tracking what files exist in the storage at all times.
 Sanitizes file names such that they are valid object keys.
 
 
-### Storage module
-Media
+### Media module
+
+##### FFOSBR.Media.getInternalStorage(stores)
+Takes an array of DeviceStorage objects and returns whichever represents the internal storage.
+
+##### FFOSBR.Media.getExternalStorage(stores)
+Takes an array of DeviceStorage objects and returns whichever represents the external storage.
+
 
 ### Messages module
 
