@@ -51,6 +51,28 @@ This is used for tracking what files exist in the storage at all times.
 Sanitizes file names such that they are valid object keys.
 
 
+### Messages module
+
+##### FFOSBR.Messages.backup(callback)
+Backups the current SMS and MMS messages on the device to external storage. 
+Callback is invoked upon completion. If an error occurred, it will be passed as the first parameter to the callback.
+
+##### FFOSBR.Messages.restore(callback)
+Firefox OS current exposes no API to restore messages to the device so this function is a noop.
+
+##### FFOSBR.Messages.clean(callback)
+Deletes the messages file from external storage. Callback is invoked upon completion. 
+If an error occurred, it will be passed as the first parameter to the callback.
+
+##### FFOSBR.Messages._getMessages(callback)
+Retrieves the current messages from the device. Callback is invoked upon completion. 
+If an error occurred, it will be passed as the first parameter to the callback.
+If no error occured then the a list of messages will be passed to the callback.
+
+##### FFOSBR.Messages._putMessagesOnSD(messageData, callback)
+Stores the pasted in messages to external storage. Callback is invoked upon completion. 
+If an error occurred, it will be passed as the first parameter to the callback.
+
 ### Restore module
 
 ##### FFOSBR.restore(onerror)
